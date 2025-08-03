@@ -1,0 +1,68 @@
+#admin {
+  padding-block: 40px;
+}
+
+.admin-content {
+  display: flex;
+  justify-content: center;
+  h1 {
+    font-size: 40px;
+    font-weight: 400;
+  }
+}
+
+
+.create-product {
+  padding-block: 40px;
+}
+.input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  .chooseInp {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    border: none;
+  }
+  input {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    max-width: 500px;
+    padding: 20px 20px;
+    background-color: #D9D9D9;
+  }
+  input::placeholder{
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+.btn{
+    display: flex;
+    gap: 20px;
+    padding-block: 50px;
+    button{
+        padding: 9px 38px;
+        border-radius: 10px;
+        font-size: 18px;
+        color: white;
+        border: none;
+    }
+    
+}
+
+.btnCreate{
+    background-color: #DDAA27;
+}
+.clearAll{
+    background-color: red;
+}
+.admin img {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  border-radius: 20px;
+}

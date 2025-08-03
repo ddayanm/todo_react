@@ -1,0 +1,28 @@
+#header{
+    padding-block: 10px;
+    display: flex;
+    gap: 20px;
+    background-color: #FFFF;
+}
+
+.header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+}
+
+
+.p {
+font-size: 25px;
+font-weight: 500;
+}
+.active{
+    color: rgb(91, 7, 7);
+}
